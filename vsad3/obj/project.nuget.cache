@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "UpAbPO+bpJY=",
+  "success": true,
+  "projectFilePath": "D:\\Учебная литература\\мага\\всад\\vsad3\\vsad3.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ноут\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Ноут\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Ноут\\.nuget\\packages\\npgsql\\8.0.3\\npgsql.8.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
